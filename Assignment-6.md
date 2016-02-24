@@ -1,3 +1,4 @@
+<!--
 Due data: Tuesday, June 16, 2015 (midnight).
 
 # Java I/O: Reading and Writing Files
@@ -633,3 +634,5 @@ java -jar ass6game.jar
 ```
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
+
+-->

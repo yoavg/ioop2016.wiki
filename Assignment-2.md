@@ -349,6 +349,20 @@ Each ball will change direction when hitting the window border.
 
 Notice that the number of balls is not fixed -- use an array to store the balls.
 
+### Task 3.4: Multiple Frames
+
+Now we want to create two frames -- one of them is a grey rectangle from (50,50) to (500,500), and the other is
+a yellow rectangle from (450,450) to (600,600).  We want the first half of the balls to bounce inside the first frame, and the second half of the balls to bounce inside the second frame.
+
+Your program should be called `MultipleFramesBouncingBallsAnimation`.
+As before, this program is invoked from the commandline, and each argument is a size of a Ball:
+```bash
+> java -cp biuoop-1.4.jar:. MultipleFramesBouncingBallsAnimation 12 2 3 4 2 9
+```
+
+(As before, the number of balls is not fixed, but you can assume an even number of balls. We note that it is a much better practice to somehow handle also the case of a non-even number of balls.)
+  
+
 ## A note on checkstyle
 
 For this assignment only, because you do not know better yet, it is OK to have the checkstyle error: 
@@ -365,8 +379,9 @@ Your final submission should include (at least) the following classes, with at l
 * Velocity
 * BouncingBallAnimation
 * MultipleBouncingBallsAnimation
+* MultipleFramesBouncingBallsAnimation
 
-Your makefile should include the targets `compile` to compile everything, as well as `run2`, `run3.2`, `run3.3` as described above.
+Your makefile should include the targets `compile` to compile everything, as well as `run2`, `run3.2`, `run3.3`, `run3.4` as described above.
 
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as the makefile.
 

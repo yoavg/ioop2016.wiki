@@ -261,7 +261,7 @@ Assuming that creating the surface and displaying the ball take roughly zero tim
 
 The animation is not really good -- things seem to jump all over the place. The problem is that the different frames are not related to each other.
 
-Lets fix that and create an animation with a moving ball.  In order to do that, we need to give our ball some speed and direction. The first step would be to define a `[Velocity](http://en.wikipedia.org/wiki/Velocity)` class:
+Lets fix that and create an animation with a moving ball.  In order to do that, we need to give our ball some speed and direction. The first step would be to define a [Velocity](http://en.wikipedia.org/wiki/Velocity) class:
 
 ```java
 // Velocity specifies the change in position on the `x` and the `y` axes.

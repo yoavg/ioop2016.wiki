@@ -79,7 +79,7 @@ public class Line {
 ```
 
 The `intersectionWith(Line other)` method is a bit complicated.
-You can find some hints about how to calculate the intersection between two line segments [here](http://community.topcoder.com/tc?module=Static&d1=tutorials&d2=geometry2).
+You can find some hints about how to calculate the intersection between two line segments [here](http://www.mathopenref.com/coordintersection.html).
 
 ### Testing your code
 You can perform some sanity-checks for your code using our provided [GeometryTester](code/ass2/GeometryTester.java) class.

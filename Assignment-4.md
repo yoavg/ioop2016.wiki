@@ -1,5 +1,4 @@
-<!--
-Due date: 17 May, 2015.
+Due date: 8 May, 2016.
 
 ## Mathematical Expressions, Automatic Differentiation and Algebraic Simplification
 
@@ -211,6 +210,13 @@ System.out.println(de); // we expect to see 4*(x^3)
 
 If your calclus is a bit rusty, the [Wikipedia page for differentiation rules]( http://en.wikipedia.org/wiki/Differentiation_rules) has a useful summary.
 
+### Dealing with mathematical constants
+What do we do with constants like `e` or `Pi` that can take part in definition of expressions,
+and that can also arise when computing derivatives? One option is to just treat them as variables,
+so `e` will be `new Var("e")`. This is consistent with the mathematics, and is a good modeling of the problem. And when someone wants to compute the value of the expression, they can either assign a value to the variable (setting `e` to 2.71828 or a similar value) or leave it as a variable. It is up to the user to assign the correct value when evaluating the expression. Taking this approach in this assignment is perfectly fine.
+
+An alternative approach is to introduce a new type, called `Const` that will be initialized upon construction with both its name and its value (`new Const("e", 2.71828)`). You can also use this approach if it is more convenient or feels more natural to you.
+
 ## Part 3 -- Simplification
 
 If you tried to differentiate some non-trivial expressions using your code from part 2,
@@ -351,4 +357,3 @@ Same as above, but also submit:
 * A file called SimplificationDemo.java with a main that demonstrates your simplification (and prints out pairs of non-simplified and simplified expressions).
 * Your makefile should include a target called "bonus" that will run your SimplificationDemo class.
  
--->

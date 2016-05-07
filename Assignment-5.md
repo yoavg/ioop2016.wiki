@@ -1,5 +1,4 @@
-<!--
-Due date: 31/5, 2015. 23:59.
+Due date: 22/5, 2016. 23:59.
 
 # Block Removal, Lives, Scores and Multiple Levels
 
@@ -569,6 +568,8 @@ public interface LevelInformation {
 
 ### The Four Levels
 
+*Note: you are not allowed to use the `drawImage` method for drawing the backgrounds.*
+
 Create 4 classes implementing the LevelInformation interface. The classes should correspond
 to the following layouts (notice also the level names displayed at the top):
 
@@ -736,4 +737,3 @@ make compile
 make jar
 java -jar ass5game.jar
 ```
--->

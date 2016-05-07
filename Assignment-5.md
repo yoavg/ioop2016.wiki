@@ -568,8 +568,6 @@ public interface LevelInformation {
 
 ### The Four Levels
 
-*Note: you are not allowed to use the `drawImage` method for drawing the backgrounds.*
-
 Create 4 classes implementing the LevelInformation interface. The classes should correspond
 to the following layouts (notice also the level names displayed at the top):
 
@@ -582,6 +580,9 @@ to the following layouts (notice also the level names displayed at the top):
 ![Level 4](ass5/level4.png)
 
 Note that in the first layout ("Direct Hit") we expect the ball to fly directly to the single block and destroy it.
+
+We don't expect the backgrounds of the levels to be exactly as our but they should be similar in complexity. You are free to create your own abstract art with the basic draw commands. 
+*Note:* you are not allowed to use the `drawImage()` method for drawing the backgrounds.
 
 ### Initialize the GameLevel based on LevelInformation
 

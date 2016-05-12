@@ -166,10 +166,10 @@ We need a HitListener that will remove blocks that are being hit. This notifier 
 
 ```java
 // a BlockRemover is in charge of removing blocks from the game, as well as keeping count
-// of the number of blocks that were removed.
+// of the number of blocks that remain.
 public class BlockRemover implements HitListener {
    private Game game;
-   private Counter removedBlocks;
+   private Counter remainingBlocks;
 
    public BlockRemover(Game game, Counter removedBlocks) { ... }
 
@@ -196,7 +196,7 @@ public class Counter {
 Notice that the Counter is passed to the BlockRemover on its constructor, and so it can
 also be accessed from outside of the BlockRemover.
 
-Modify the Game class to include a member of type `Counter`, keeping track of the number of removed (or remaining) blocks.
+Modify the Game class to include a member of type `Counter`, keeping track of the number of remained (or removed) blocks.
 Implement the BlockRemover, create a BlockRemover object that holds a reference to the counter, and register the block remover object as a listener to all the blocks. 
 Run a game, and verify that blocks that reach 0 hit-points are indeed being removed.
 Now, change the `run()` method of Game so that it will exit (`return`) when no more blocks are available. Note that once you created a GUI window, your program will not terminate until you release/close the window. When you are done with your program and want to terminate, you should call the `gui.close()` method that will clear the GUI resources and close the window.

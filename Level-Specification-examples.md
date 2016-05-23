@@ -150,7 +150,7 @@ block_definitions:definitions/final_four_block_definitions.txt
 blocks_start_x:25
 blocks_start_y:80
 row_height:25
-num_blocks:135
+num_blocks:105
 START_BLOCKS
 -
 -

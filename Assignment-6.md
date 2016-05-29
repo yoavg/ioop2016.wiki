@@ -1,4 +1,4 @@
-Due data: Tuesday, June 19, 2016 (midnight).
+Due data: Tuesday, June 12, 2016 (midnight).
 
 # Java I/O: Reading and Writing Files
 ## High-scores, level-specification files.

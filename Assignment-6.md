@@ -590,7 +590,7 @@ The location of the default level-sets file should be hard-coded in your code, a
 
 ## Part 6: Deployment -- creating an executable .jar file.
 
-We want the ability to distribute the game as a single self containing unit, so your goal is to create a _self-executing jar_ containing everything you need for the game (except the `biuoop-1.3.jar`).
+We want the ability to distribute the game as a single self containing unit, so your goal is to create a _self-executing jar_ containing everything you need for the game (except the `biuoop-1.4.jar`).
 
 This means that we should be able to run your game using the command:
 ```
@@ -621,7 +621,7 @@ java -jar ass6game.jar
 We should also be able to call the main class directly, providing our own level-sets file (remember that all our paths are relative to the class-path so you will need to add another path to the class-path so that the JVM will be able to find your file and the other files it points to):
 
 ```
-java -cp biuoop-1.3.jar:ass6game.jar:resources Ass6Game our_level_sets_file_relative_to_resources_folder
+java -cp biuoop-1.4.jar:ass6game.jar:resources Ass6Game our_level_sets_file_relative_to_resources_folder
 ```
 
 The jar file should be created in the same directory as the makefile. To be clear, we should be able to use the following commands to run your code:
